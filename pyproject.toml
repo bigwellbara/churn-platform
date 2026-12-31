@@ -49,7 +49,7 @@ dev = [
 ]
 # Load testing, kept out of CI: `uv run --group load locust ...` (see docs/LOAD_TEST.md)
 load = [
-    "locust==2.47.0",
+    "locust==2.48.0",
 ]
 # Notebook tooling, kept out of CI: `uv sync --group eda`
 eda = [
